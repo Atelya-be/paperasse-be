@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cybersécurité PME Belgique"
+  short_description: "Socle cyber et plan de remédiation"
+  default_prompt: "Use $cybersecurity-be to assess my Belgian SME security baseline."

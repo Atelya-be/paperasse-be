@@ -1,0 +1,4 @@
+interface:
+  display_name: "Export PME Belgique"
+  short_description: "Parcours export UE et hors UE"
+  default_prompt: "Use $export-be to prepare my Belgian SME export sale."

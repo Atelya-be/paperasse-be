@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subsides PME Belgique"
+  short_description: "Chèques-entreprises, primes régionales, ONSS, de minimis"
+  default_prompt: "Use $subsidies-be to identify Belgian SME grants and subsidies (Wallonia, Brussels, Flanders, federal) for my project."

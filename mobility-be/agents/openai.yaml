@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobilité PME Belgique"
+  short_description: "Voitures, vélos et budget mobilité"
+  default_prompt: "Use $mobility-be to review my Belgian SME mobility policy."
