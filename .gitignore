@@ -1,0 +1,15 @@
+# Données propres à l'entreprise et secrets
+accountant-be/company.json
+.env
+.env.*
+!.env.example
+
+# Données et documents produits localement
+accountant-be/data/transactions/
+accountant-be/data/invoices/
+accountant-be/data/accountable-export.json
+accountant-be/output/
+*.log
+
+# Dépendances locales
+node_modules/

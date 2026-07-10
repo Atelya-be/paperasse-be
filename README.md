@@ -11,9 +11,9 @@ Fork belge de [paperasse](https://github.com/romainsimon/paperasse) par Romain S
 
 ## FR — Français
 
-Collection de 16 skills pour agents IA couvrant la comptabilité, fiscalité, droit notarial, droit social, urbanisme, marchés publics, immobilier et procédures d'exécution belges. Répond en FR · NL · DE · EN selon la langue de votre question.
+Collection de 23 skills pour agents IA couvrant la comptabilité, fiscalité, droit notarial, droit social, urbanisme, marchés publics, immobilier et procédures d'exécution belges. Répond en FR · NL · DE · EN selon la langue de votre question.
 
-### Les 16 skills
+### Les 23 skills
 
 **Comptabilité & Fiscalité**
 
@@ -51,6 +51,18 @@ Collection de 16 skills pour agents IA couvrant la comptabilité, fiscalité, dr
 |-------|------|---------------|
 | **`bailiff-be`** | Huissier de Justice | Significations (art. 32-46 CJ), commandements, saisies (quotités 2025, protection 1 341 EUR), expulsion, vente judiciaire, constats, RCD, tarif AR 30/11/1976 |
 
+**Conformité opérationnelle**
+
+| Skill | Rôle | Ce qu'il fait |
+|---|---|---|
+| **`e-invoicing-be`** | Facturation électronique | Préparation Peppol/BIS et factures structurées |
+| **`enterprise-onboarding-be`** | Démarrage entreprise | Profil BCE/KBO et jalons de conformité |
+| **`compliance-calendar-be`** | Calendrier de conformité | Échéances TVA, société et social |
+| **`property-journey-be`** | Parcours immobilier | Checklists régionales achat, vente, bail et travaux |
+| **`vat-decision-be`** | Décision TVA | Traitement TVA fondé sur les faits et preuves |
+| **`admin-documents-be`** | Documents administratifs | Brouillons sûrs et checklists |
+| **`legal-traceability-be`** | Traçabilité juridique | Sources, hypothèses, dates et contrôles de revue |
+
 ### Installation
 
 ```
@@ -60,17 +72,24 @@ Lance ensuite le setup pour la gestion de ma paperasse belge
 
 ### Intégrations
 
-- **Qonto** — transactions bancaires (commun avec paperasse FR)
-- **Stripe** — paiements (commun avec paperasse FR)
-- **Accountable** — comptabilité freelance belge (`accountant-be/integrations/accountable/`)
+- **Qonto** — transactions bancaires
+- **Stripe** — paiements
+
+### Périmètre des scripts
+
+Les scripts fournis sont des aides locales : calculs déterministes et connecteurs
+de paiement. Ils ne déposent aucune déclaration et ne remplacent ni un logiciel
+comptable belge, ni un professionnel. Les anciens scripts français (SIREN/SIRET,
+FEC, PCG, Factur-X et données immobilières françaises) ont été retirés afin
+d'éviter leur usage accidentel en Belgique.
 
 ---
 
 ## NL — Nederlands
 
-Collectie van 16 skills voor AI-agenten voor de Belgische boekhouding, fiscaliteit, notarieel recht, sociaal recht, stedenbouw, vastgoed en gerechtelijke uitvoering. Antwoordt in FR · NL · DE · EN naargelang de taal van uw vraag.
+Collectie van 23 skills voor AI-agenten voor de Belgische boekhouding, fiscaliteit, notarieel recht, sociaal recht, stedenbouw, vastgoed en gerechtelijke uitvoering. Antwoordt in FR · NL · DE · EN naargelang de taal van uw vraag.
 
-### De 16 skills
+### De 23 skills
 
 **Boekhouding & Fiscaliteit**
 
@@ -108,6 +127,18 @@ Collectie van 16 skills voor AI-agenten voor de Belgische boekhouding, fiscalite
 |-------|-----|-------------|
 | **`bailiff-be`** | Gerechtsdeurwaarder | Betekeningen (art. 32-46 Ger.W.), bevelen, beslagen (quotiteiten 2025, bescherming 1 341 EUR), uithuiszetting, gerechtelijke verkoop, vaststellingsakten, collectieve schuldenregeling, tarief KB 30/11/1976 |
 
+**Operationele compliance**
+
+| Skill | Rol | Wat doet het |
+|---|---|---|
+| **`e-invoicing-be`** | E-facturatie | Peppol/BIS-gereedheid en gestructureerde facturen |
+| **`enterprise-onboarding-be`** | Opstart onderneming | BCE/KBO-profiel en compliance-mijlpalen |
+| **`compliance-calendar-be`** | Compliancekalender | BTW-, vennootschaps- en sociale deadlines |
+| **`property-journey-be`** | Vastgoedtraject | Gewestelijke checklists voor vastgoedprojecten |
+| **`vat-decision-be`** | BTW-beslissing | Gedocumenteerde BTW-behandeling |
+| **`admin-documents-be`** | Administratieve documenten | Veilige ontwerpen en checklists |
+| **`legal-traceability-be`** | Juridische traceerbaarheid | Bronnen, aannames, data en reviewcontroles |
+
 ### Installatie
 
 ```
@@ -119,11 +150,11 @@ Start daarna de setup voor het beheer van mijn Belgische administratie
 
 ## DE — Deutsch
 
-Sammlung von 16 Skills für KI-Agenten für belgische Buchhaltung, Steuerrecht, Notariatsrecht, Sozialrecht, Städtebaurecht, Immobilien und Zwangsvollstreckung. Antwortet auf FR · NL · DE · EN je nach Sprache Ihrer Frage.
+Sammlung von 23 Skills für KI-Agenten für belgische Buchhaltung, Steuerrecht, Notariatsrecht, Sozialrecht, Städtebaurecht, Immobilien und Zwangsvollstreckung. Antwortet auf FR · NL · DE · EN je nach Sprache Ihrer Frage.
 
 **Hinweis Deutschsprachige Gemeinschaft (DG):** Das wallonische Recht gilt für Einregistrierungsgebühren und Erbschaftssteuer. Sitz: Eupen. Steuerformulare (Tax-on-web) seit 2022 auf Deutsch verfügbar.
 
-### Die 16 Skills
+### Die 23 Skills
 
 **Buchhaltung & Steuerrecht**
 
@@ -161,6 +192,18 @@ Sammlung von 16 Skills für KI-Agenten für belgische Buchhaltung, Steuerrecht, 
 |-------|-------|---------|
 | **`bailiff-be`** | Gerichtsvollzieher | Zustellungen (Art. 32-46 GerO), Zahlungsbefehle, Pfändungen (Pfändungsfreigrenzen 2025, Kontoschutz 1 341 EUR), Zwangsräumung, Versteigerung, Feststellungsprotokolle, kollektive Schuldenregelung, Tarif KB 30/11/1976 |
 
+**Operative Compliance**
+
+| Skill | Rolle | Funktion |
+|---|---|---|
+| **`e-invoicing-be`** | E-Rechnung | Peppol/BIS-Bereitschaft und strukturierte Rechnungen |
+| **`enterprise-onboarding-be`** | Unternehmensstart | BCE/KBO-Profil und Compliance-Meilensteine |
+| **`compliance-calendar-be`** | Compliance-Kalender | MwSt-, Gesellschafts- und Sozialfristen |
+| **`property-journey-be`** | Immobilienprozess | Regionale Checklisten für Immobilienprojekte |
+| **`vat-decision-be`** | MwSt-Entscheidung | Dokumentierte MwSt-Behandlung |
+| **`admin-documents-be`** | Verwaltungsdokumente | Sichere Entwürfe und Checklisten |
+| **`legal-traceability-be`** | Rechtliche Nachvollziehbarkeit | Quellen, Annahmen, Daten und Prüfungskontrollen |
+
 ### Installation
 
 ```
@@ -172,9 +215,9 @@ Starte danach das Setup für die Verwaltung meiner belgischen Bürokratie
 
 ## EN — English
 
-Collection of 16 AI agent skills for Belgian accounting, taxation, notarial law, social law, planning, real estate and debt enforcement. Responds in FR · NL · DE · EN depending on the language of your question.
+Collection of 23 AI agent skills for Belgian accounting, taxation, notarial law, social law, planning, real estate and debt enforcement. Responds in FR · NL · DE · EN depending on the language of your question.
 
-### The 16 skills
+### The 23 skills
 
 **Accounting & Taxation**
 
@@ -211,6 +254,18 @@ Collection of 16 AI agent skills for Belgian accounting, taxation, notarial law,
 | Skill | Role | What it does |
 |-------|------|-------------|
 | **`bailiff-be`** | Bailiff / Process Server | Service of process (art. 32-46 JC), payment orders, garnishment (2025 exempt amounts, €1,341 bank protection), eviction, judicial sale, official records, collective debt settlement, regulated tariff AR 30/11/1976 |
+
+### Operational compliance
+
+| Skill | Role | What it does |
+|---|---|---|
+| **`e-invoicing-be`** | E-invoicing | Peppol/BIS readiness and structured-invoice workflow |
+| **`enterprise-onboarding-be`** | Company setup | BCE/KBO-based profile and compliance starting points |
+| **`compliance-calendar-be`** | Compliance calendar | VAT, corporate, social and governance milestones |
+| **`property-journey-be`** | Property journey | Regional buying, selling, renting and renovation checklists |
+| **`vat-decision-be`** | VAT decision | Evidence-based VAT treatment workflow |
+| **`admin-documents-be`** | Administrative documents | Safe drafts and document checklists |
+| **`legal-traceability-be`** | Legal traceability | Assumptions, sources, effective dates and review controls |
 
 ### Installation
 

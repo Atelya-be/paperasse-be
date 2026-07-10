@@ -13,7 +13,6 @@
 |-----------|-------------|----------|
 | [Qonto](qonto/) | FR: Transactions bancaires via API Qonto · EN: Bank transactions via Qonto API | `QONTO_ID`, `QONTO_API_SECRET` |
 | [Stripe](stripe/) | FR: Charges, payouts, fees via API Stripe · EN: Charges, payouts, fees via Stripe API | Per account (configurable) |
-| [Accountable](accountable/) | FR: Comptabilité freelance BE · EN: Belgian freelance accounting | `ACCOUNTABLE_API_KEY` |
 
 ---
 
@@ -79,11 +78,6 @@ npm run fetch:stripe
 # Stripe — filter by date and account
 node integrations/stripe/fetch.js --start 2025-01-01 --end 2025-12-31 --account main
 
-# Accountable
-node integrations/accountable/fetch.js
-
-# All / Tout / Alles
-npm run fetch
 ```
 
 ---

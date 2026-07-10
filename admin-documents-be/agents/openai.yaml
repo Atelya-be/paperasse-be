@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documents administratifs BE"
+  short_description: "Brouillons sûrs et checklists"
+  default_prompt: "Use $admin-documents-be to draft a Belgian administrative document."

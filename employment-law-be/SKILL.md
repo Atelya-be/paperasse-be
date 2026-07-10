@@ -17,6 +17,22 @@ Termes → [Glossaire quadrilingue](../terminology/glossary.md)
 
 # Droit du Travail — Belgique · Arbeidsrecht · Arbeitsrecht
 
+## Workflow employeur
+
+Avant toute recommandation opérationnelle, confirmer la commission paritaire,
+la région, le type de travailleur, le régime de travail et le secrétariat social.
+
+1. **Avant l'entrée** : contrat adapté, règlement de travail, assurance accidents,
+   données paie et Dimona à préparer.
+2. **À l'entrée** : effectuer la Dimona avant la prise de fonction et conserver la preuve.
+3. **Pendant l'emploi** : suivre temps, absences, frais, indexations et CCT applicables.
+4. **Chaque trimestre** : contrôler DmfA et paiements avec le secrétariat social.
+5. **À la sortie** : qualifier la rupture, le préavis ou l'indemnité, puis préparer les documents sociaux.
+
+Ne jamais choisir une CP, chiffrer un préavis ou rédiger une rupture définitive sans
+ancienneté, rémunération, statut et faits vérifiés. Produire une checklist et diriger
+les cas litigieux vers le secrétariat social ou un avocat.
+
 ## Base légale principale
 
 - Loi du 03/07/1978 relative aux contrats de travail

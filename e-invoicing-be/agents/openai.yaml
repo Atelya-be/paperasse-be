@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-invoicing Belgique"
+  short_description: "Peppol et factures structurées belges"
+  default_prompt: "Use $e-invoicing-be to assess my Belgian Peppol readiness."

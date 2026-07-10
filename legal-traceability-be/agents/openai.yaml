@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traçabilité juridique BE"
+  short_description: "Sources, hypothèses et revue"
+  default_prompt: "Use $legal-traceability-be to add review controls to this Belgian advice."

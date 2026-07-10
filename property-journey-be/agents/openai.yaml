@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parcours immobilier Belgique"
+  short_description: "Checklists régionales immobilier"
+  default_prompt: "Use $property-journey-be to prepare my Belgian property project."

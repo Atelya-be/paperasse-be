@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onboarding entreprise Belgique"
+  short_description: "Profil BCE/KBO et premiers jalons"
+  default_prompt: "Use $enterprise-onboarding-be to set up my Belgian company profile."

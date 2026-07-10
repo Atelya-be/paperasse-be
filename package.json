@@ -1,0 +1,18 @@
+{
+  "name": "paperasse-be",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Belgian administrative skills and optional payment connectors",
+  "scripts": {
+    "test": "node accountant-be/scripts/test-deterministic-calculations.js",
+    "check": "node --check accountant-be/scripts/calc.js && node --check accountant-be/integrations/qonto/fetch.js && node --check accountant-be/integrations/stripe/fetch.js",
+    "fetch:qonto": "node accountant-be/integrations/qonto/fetch.js",
+    "fetch:stripe": "node accountant-be/integrations/stripe/fetch.js"
+  },
+  "dependencies": {
+    "stripe": "^18.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

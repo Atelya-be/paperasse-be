@@ -1,6 +1,7 @@
 ---
 name: bailiff-be
 metadata:
+  last_updated: 2026-06-22
   avatar: ⚖️
   author: IT-Transform
   version: 1.0.0

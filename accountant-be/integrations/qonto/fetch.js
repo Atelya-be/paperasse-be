@@ -179,13 +179,18 @@ async function main() {
   console.log('Récupération des informations Qonto...');
   const org = await getOrganization();
 
-  console.log(`Organisation : ${org.organization.slug}`);
-  console.log(`Comptes bancaires : ${org.organization.bank_accounts.length}`);
+  const organization = org.organization;
+  if (!organization || !Array.isArray(organization.bank_accounts)) {
+    throw new Error('Réponse Qonto inattendue : organisation ou comptes bancaires absents.');
+  }
+
+  console.log(`Organisation : ${organization.slug}`);
+  console.log(`Comptes bancaires : ${organization.bank_accounts.length}`);
 
   const outputDir = path.join(__dirname, '../../data/transactions');
   fs.mkdirSync(outputDir, { recursive: true });
 
-  for (const account of org.organization.bank_accounts) {
+  for (const account of organization.bank_accounts) {
     console.log(`\nRécupération des transactions pour ${account.name} (${account.iban})...`);
 
     const transactions = await getAllTransactions(account.iban, options);

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Décision TVA Belgique"
+  short_description: "Traitement TVA documenté"
+  default_prompt: "Use $vat-decision-be to assess this Belgian VAT transaction."

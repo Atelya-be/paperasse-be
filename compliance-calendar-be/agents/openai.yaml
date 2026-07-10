@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calendrier conformité Belgique"
+  short_description: "Échéances TVA, société et social"
+  default_prompt: "Use $compliance-calendar-be to create my Belgian compliance calendar."
