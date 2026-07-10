@@ -1,0 +1,4 @@
+interface:
+  display_name: "Financement PME Belgique"
+  short_description: "Dette, fonds propres et tax shelter"
+  default_prompt: "Use $fundraising-be to compare funding options for my Belgian SME."

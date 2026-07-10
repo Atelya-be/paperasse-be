@@ -11,9 +11,9 @@ Fork belge de [paperasse](https://github.com/romainsimon/paperasse) par Romain S
 
 ## FR — Français
 
-Collection de 23 skills pour agents IA couvrant la comptabilité, fiscalité, droit notarial, droit social, urbanisme, marchés publics, immobilier et procédures d'exécution belges. Répond en FR · NL · DE · EN selon la langue de votre question.
+Collection de 31 skills pour agents IA couvrant la comptabilité, fiscalité, droit notarial, droit social, urbanisme, marchés publics, immobilier et procédures d'exécution belges. Répond en FR · NL · DE · EN selon la langue de votre question.
 
-### Les 23 skills
+### Les 31 skills
 
 **Comptabilité & Fiscalité**
 
@@ -63,6 +63,19 @@ Collection de 23 skills pour agents IA couvrant la comptabilité, fiscalité, dr
 | **`admin-documents-be`** | Documents administratifs | Brouillons sûrs et checklists |
 | **`legal-traceability-be`** | Traçabilité juridique | Sources, hypothèses, dates et contrôles de revue |
 
+**Entreprise & Croissance**
+
+| Skill | Rôle | Ce qu'il fait |
+|---|---|---|
+| **`subsidies-be`** | Subsides PME | Aides régionales (chèques-entreprises WL, primes BXL, VLAIO), de minimis 300k€, emploi/énergie/R&D/numérique |
+| **`cashflow-be`** | Trésorerie | Prévision 13 semaines / 12 mois, TVA-ONSS-VA intégrés, délais paiement B2B, DSO/BFR, scénarios de stress |
+| **`fundraising-be`** | Levée de fonds | Augmentation capital CSA, tax shelter 30/45%, prêts Coup de Pouce/Winwin/Proxi, garanties, pacte d'actionnaires |
+| **`export-be`** | Export & douane | Incoterms 2020, TVA intracom (art. 39bis), export hors-UE (art. 39, EORI), OSS/IOSS, AWEX/hub.brussels/FIT |
+| **`small-business-vat-be`** | Franchise TVA | Régime art. 56bis (seuil 25k€), régime transfrontalier UE 2025, e604A/B/C, bascule de régime |
+| **`mobility-be`** | Mobilité & fiscalité auto | Verdissement fiscal, ATN CO2, cotisation solidarité, budget mobilité, indemnité vélo CCT 164 |
+| **`cybersecurity-be`** | Cybersécurité PME | CCB/CyFun, NIS2 (loi 26/4/2024), CRA, notification incident 24h/72h, RGPD art. 33-34, aides Cyberscan |
+| **`sustainability-be`** | Durabilité / ESG | CSRD + Omnibus 2026, VSME, double matérialité, scopes 1/2/3, énergie/achats/déchets, appels à projets |
+
 ### Installation
 
 ```
@@ -87,9 +100,9 @@ d'éviter leur usage accidentel en Belgique.
 
 ## NL — Nederlands
 
-Collectie van 23 skills voor AI-agenten voor de Belgische boekhouding, fiscaliteit, notarieel recht, sociaal recht, stedenbouw, vastgoed en gerechtelijke uitvoering. Antwoordt in FR · NL · DE · EN naargelang de taal van uw vraag.
+Collectie van 31 skills voor AI-agenten voor de Belgische boekhouding, fiscaliteit, notarieel recht, sociaal recht, stedenbouw, vastgoed en gerechtelijke uitvoering. Antwoordt in FR · NL · DE · EN naargelang de taal van uw vraag.
 
-### De 23 skills
+### De 31 skills
 
 **Boekhouding & Fiscaliteit**
 
@@ -139,6 +152,19 @@ Collectie van 23 skills voor AI-agenten voor de Belgische boekhouding, fiscalite
 | **`admin-documents-be`** | Administratieve documenten | Veilige ontwerpen en checklists |
 | **`legal-traceability-be`** | Juridische traceerbaarheid | Bronnen, aannames, data en reviewcontroles |
 
+**Onderneming & Groei**
+
+| Skill | Rol | Wat doet het |
+|---|---|---|
+| **`subsidies-be`** | KMO-subsidies | Gewestelijke steun (cheques WL, premies BXL, VLAIO), de minimis 300k€, tewerkstelling/energie/O&O/digitaal |
+| **`cashflow-be`** | Kasstroom | Prognose 13 weken / 12 maanden, BTW-RSZ-VA geïntegreerd, B2B-betaaltermijnen, DSO/BHB, stressscenario's |
+| **`fundraising-be`** | Kapitaalophaling | Kapitaalverhoging WVV, tax shelter 30/45%, Winwinlening/Coup de Pouce/Proxi, waarborgen, aandeelhoudersovereenkomst |
+| **`export-be`** | Export & douane | Incoterms 2020, intracommunautaire BTW (art. 39bis), export buiten EU (art. 39, EORI), OSS/IOSS, FIT/AWEX/hub |
+| **`small-business-vat-be`** | BTW-vrijstelling | Regeling art. 56bis (drempel 25k€), grensoverschrijdende EU-regeling 2025, e604A/B/C, regimewissel |
+| **`mobility-be`** | Mobiliteit & autofiscaliteit | Vergroening, VAA CO2, solidariteitsbijdrage, mobiliteitsbudget, fietsvergoeding CAO 164 |
+| **`cybersecurity-be`** | Cyberveiligheid KMO | CCB/CyFun, NIS2 (Wet 26/4/2024), CRA, incidentmelding 24u/72u, AVG art. 33-34, Cyberscan-steun |
+| **`sustainability-be`** | Duurzaamheid / ESG | CSRD + Omnibus 2026, VSME, dubbele materialiteit, scopes 1/2/3, energie/aankopen/afval, projectoproepen |
+
 ### Installatie
 
 ```
@@ -150,11 +176,11 @@ Start daarna de setup voor het beheer van mijn Belgische administratie
 
 ## DE — Deutsch
 
-Sammlung von 23 Skills für KI-Agenten für belgische Buchhaltung, Steuerrecht, Notariatsrecht, Sozialrecht, Städtebaurecht, Immobilien und Zwangsvollstreckung. Antwortet auf FR · NL · DE · EN je nach Sprache Ihrer Frage.
+Sammlung von 31 Skills für KI-Agenten für belgische Buchhaltung, Steuerrecht, Notariatsrecht, Sozialrecht, Städtebaurecht, Immobilien und Zwangsvollstreckung. Antwortet auf FR · NL · DE · EN je nach Sprache Ihrer Frage.
 
 **Hinweis Deutschsprachige Gemeinschaft (DG):** Das wallonische Recht gilt für Einregistrierungsgebühren und Erbschaftssteuer. Sitz: Eupen. Steuerformulare (Tax-on-web) seit 2022 auf Deutsch verfügbar.
 
-### Die 23 Skills
+### Die 31 Skills
 
 **Buchhaltung & Steuerrecht**
 
@@ -204,6 +230,19 @@ Sammlung von 23 Skills für KI-Agenten für belgische Buchhaltung, Steuerrecht, 
 | **`admin-documents-be`** | Verwaltungsdokumente | Sichere Entwürfe und Checklisten |
 | **`legal-traceability-be`** | Rechtliche Nachvollziehbarkeit | Quellen, Annahmen, Daten und Prüfungskontrollen |
 
+**Unternehmen & Wachstum**
+
+| Skill | Rolle | Funktion |
+|---|---|---|
+| **`subsidies-be`** | KMU-Fördermittel | Regionale Beihilfen (Schecks WL, Prämien BXL, VLAIO), De-minimis 300k€, Beschäftigung/Energie/FuE/Digital |
+| **`cashflow-be`** | Liquidität | Prognose 13 Wochen / 12 Monate, MwSt-LSS-VZ integriert, B2B-Zahlungsfristen, DSO/Betriebskapital, Stressszenarien |
+| **`fundraising-be`** | Kapitalbeschaffung | Kapitalerhöhung GmbH-Recht, Tax Shelter 30/45%, Darlehen Coup de Pouce/Winwin/Proxi, Garantien, Gesellschaftervereinbarung |
+| **`export-be`** | Export & Zoll | Incoterms 2020, innergem. MwSt (Art. 39bis), Ausfuhr Drittland (Art. 39, EORI), OSS/IOSS, AWEX/hub.brussels/FIT |
+| **`small-business-vat-be`** | MwSt-Befreiung | Regelung Art. 56bis (Schwelle 25k€), grenzüberschreitende EU-Regelung 2025, e604A/B/C, Regimewechsel |
+| **`mobility-be`** | Mobilität & Kfz-Steuer | Steuerliche Begrünung, Sachbezug CO2, Solidaritätsbeitrag, Mobilitätsbudget, Fahrradentschädigung KAA 164 |
+| **`cybersecurity-be`** | Cybersicherheit KMU | CCB/CyFun, NIS2 (Gesetz 26/4/2024), CRA, Vorfallmeldung 24h/72h, DSGVO Art. 33-34, Cyberscan-Hilfen |
+| **`sustainability-be`** | Nachhaltigkeit / ESG | CSRD + Omnibus 2026, VSME, doppelte Wesentlichkeit, Scopes 1/2/3, Energie/Einkauf/Abfall, Projektaufrufe |
+
 ### Installation
 
 ```
@@ -215,9 +254,9 @@ Starte danach das Setup für die Verwaltung meiner belgischen Bürokratie
 
 ## EN — English
 
-Collection of 23 AI agent skills for Belgian accounting, taxation, notarial law, social law, planning, real estate and debt enforcement. Responds in FR · NL · DE · EN depending on the language of your question.
+Collection of 31 AI agent skills for Belgian accounting, taxation, notarial law, social law, planning, real estate and debt enforcement. Responds in FR · NL · DE · EN depending on the language of your question.
 
-### The 23 skills
+### The 31 skills
 
 **Accounting & Taxation**
 
@@ -266,6 +305,19 @@ Collection of 23 AI agent skills for Belgian accounting, taxation, notarial law,
 | **`vat-decision-be`** | VAT decision | Evidence-based VAT treatment workflow |
 | **`admin-documents-be`** | Administrative documents | Safe drafts and document checklists |
 | **`legal-traceability-be`** | Legal traceability | Assumptions, sources, effective dates and review controls |
+
+**Business & Growth**
+
+| Skill | Role | What it does |
+|---|---|---|
+| **`subsidies-be`** | SME subsidies | Regional grants (WL enterprise cheques, BXL premiums, VLAIO), de minimis €300k, hiring/energy/R&D/digital |
+| **`cashflow-be`** | Cash flow | 13-week / 12-month forecast, VAT-NSSO-prepayments integrated, B2B payment terms, DSO/working capital, stress scenarios |
+| **`fundraising-be`** | Fundraising | CSA capital increase, tax shelter 30/45%, Coup de Pouce/Winwin/Proxi loans, guarantees, shareholders' agreement |
+| **`export-be`** | Export & customs | Incoterms 2020, intra-EU VAT (art. 39bis), non-EU export (art. 39, EORI), OSS/IOSS, AWEX/hub.brussels/FIT |
+| **`small-business-vat-be`** | VAT exemption | Art. 56bis scheme (€25k threshold), cross-border EU scheme 2025, e604A/B/C, regime switching |
+| **`mobility-be`** | Mobility & company cars | Green tax reform, CO2 benefit-in-kind, solidarity contribution, mobility budget, bicycle allowance CBA 164 |
+| **`cybersecurity-be`** | SME cybersecurity | CCB/CyFun, NIS2 (Law 26/4/2024), CRA, incident notification 24h/72h, GDPR art. 33-34, Cyberscan support |
+| **`sustainability-be`** | Sustainability / ESG | CSRD + Omnibus 2026, VSME, double materiality, scopes 1/2/3, energy/procurement/waste, project calls |
 
 ### Installation
 

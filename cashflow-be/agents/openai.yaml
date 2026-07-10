@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trésorerie PME Belgique"
+  short_description: "Prévisions et alertes de trésorerie"
+  default_prompt: "Use $cashflow-be to build a Belgian SME cash-flow forecast."

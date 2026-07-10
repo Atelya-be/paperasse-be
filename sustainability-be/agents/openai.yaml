@@ -1,0 +1,4 @@
+interface:
+  display_name: "Durabilité PME Belgique"
+  short_description: "Plan ESG pragmatique pour les PME"
+  default_prompt: "Use $sustainability-be to build a Belgian SME sustainability plan."

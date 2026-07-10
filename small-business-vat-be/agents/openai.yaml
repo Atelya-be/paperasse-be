@@ -1,0 +1,4 @@
+interface:
+  display_name: "TVA petite entreprise Belgique"
+  short_description: "Franchise TVA et suivi du seuil PME"
+  default_prompt: "Use $small-business-vat-be to assess my Belgian VAT exemption regime."
