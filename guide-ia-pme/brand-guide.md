@@ -124,7 +124,44 @@ Deux familles maximum. Pas de troisième police « pour faire joli ».
 - Emoji comme icônes. Icônes en trait fin (style Lucide) uniquement.
 - Statistiques, logos clients ou témoignages inventés.
 
-## 6. Mentions obligatoires
+## 6. Appel à l'action (Atelya)
+
+Le guide est payant : le lecteur ne doit pas avoir l'impression d'avoir acheté une brochure commerciale. L'appel à l'action est donc présent, mais à des endroits précis, et toujours après avoir donné la méthode complète. On ne retient jamais une information pour la vendre ensuite.
+
+### Où il apparaît
+
+| Emplacement | Forme | Pourquoi là |
+|---|---|---|
+| Fin du chapitre 2 (diagnostic) | Encadré « Aller plus loin avec Atelya » | Le lecteur vient de lister ses tâches et peut vouloir un regard extérieur |
+| Fin du chapitre 5 (cadre juridique) | Encadré « Aller plus loin avec Atelya » | C'est le chapitre où le doute est le plus fort |
+| Fin du chapitre 6 (pilote) | Encadré « Aller plus loin avec Atelya » | Le lecteur passe à l'action et peut vouloir être accompagné |
+| Dernière page | Page entière « Travailler avec Atelya » | Après la conclusion, quand le guide a fait ses preuves |
+| Quatrième de couverture | Une ligne + adresse du site | Signature |
+
+Pas d'appel à l'action dans les chapitres 1, 3, 4 et 7, ni au milieu d'une fiche.
+
+### Ton
+
+Sobre, comme le reste du guide. Pas de point d'exclamation, pas de promesse chiffrée, pas d'urgence artificielle (« offre limitée »). On dit ce qu'Atelya fait et comment la contacter.
+
+### Encadré de fin de chapitre (modèle)
+
+> **Aller plus loin avec Atelya**
+> Besoin d'aide pour [objet lié au chapitre : choisir vos premières tâches / vérifier votre cadre juridique / lancer votre pilote] ? Atelya accompagne les PME belges dans l'adoption de l'IA : [offre à préciser]. atelya.be
+
+### Page finale (modèle)
+
+> **Besoin d'aide pour adopter l'IA dans votre PME ?**
+>
+> Ce guide vous donne la méthode. Si vous préférez être accompagné pour l'appliquer, Atelya peut intervenir à chaque étape : [offres à préciser, par exemple diagnostic de vos tâches, atelier d'équipe, mise en place d'un pilote, rédaction de votre charte IA].
+>
+> Atelya est une entreprise belge spécialisée dans les outils d'IA adaptés au droit et aux démarches belges.
+>
+> atelya.be · [e-mail de contact] · [téléphone]
+
+**[À COMPLÉTER]** : liste exacte des offres, coordonnées, éventuelle remise réservée aux acheteurs du guide.
+
+## 7. Mentions obligatoires
 
 Sur la page de copyright :
 
@@ -134,7 +171,7 @@ Sur la page de copyright :
 - Mention de relecture juridique (nom ou qualité du relecteur) **[À DÉCIDER]**
 - Licence d'utilisation de l'acheteur (usage interne à l'entreprise, pas de redistribution)
 
-## 7. Checklist avant publication
+## 8. Checklist avant publication
 
 - [ ] Chaque référence juridique vérifiée à la date de publication
 - [ ] Chaque chiffre a une source citée

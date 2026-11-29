@@ -37,7 +37,7 @@
 3. **Les fausses bonnes idées.** Tâches rares, tâches où l'erreur coûte cher (déclarations fiscales, licenciements), tâches qui dépendent d'un savoir non écrit.
 4. **Choisir ses trois tâches.** Une facile (gain rapide, confiance), une moyenne, une ambitieuse plus tard.
 
-**Encadrés :** En pratique — remplir la grille (modèle en annexe A).
+**Encadrés :** En pratique — remplir la grille (modèle en annexe A). Aller plus loin avec Atelya — aide au choix des premières tâches.
 **Annexe liée :** A (grille de diagnostic).
 
 ---
@@ -104,6 +104,7 @@
 **Encadrés :** Base légale à chaque section. Attention — « ne jamais coller dans un outil grand public : données de santé, numéros de registre national, fichiers clients complets ».
 **Annexe liée :** C (charte IA interne).
 **Relecture juridique obligatoire sur tout ce chapitre.**
+**Appel à l'action :** encadré « Aller plus loin avec Atelya » — vérification du cadre juridique et rédaction de la charte.
 
 ---
 
@@ -119,6 +120,7 @@
 
 **Aides publiques.** Chèques-entreprises en Wallonie (dont transformation numérique), aides régionales à Bruxelles **[À VÉRIFIER : dispositifs ouverts et montants à la date de publication]**. *Source interne : skill `subsidies-be`.*
 **Annexe liée :** D (plan de pilote sur 30 jours).
+**Appel à l'action :** encadré « Aller plus loin avec Atelya » — accompagnement du pilote.
 
 ---
 
@@ -138,6 +140,10 @@
 ## Conclusion — La suite (1 p.)
 
 Ce qu'on a fait, l'étape suivante (deuxième et troisième tâches), comment rester à jour (date de mise à jour du guide, sources officielles à suivre : APD, CCB, SPF Économie, Commission européenne).
+
+## Page finale — Travailler avec Atelya (1 p.)
+
+« Besoin d'aide pour adopter l'IA dans votre PME ? » Ce qu'Atelya propose, coordonnées, éventuelle remise acheteurs. Modèle dans `brand-guide.md`, section 6. Quatrième de couverture : une ligne et atelya.be.
 
 ---
 
