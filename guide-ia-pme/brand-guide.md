@@ -57,7 +57,7 @@ révolutionnaire, magique, boost, game changer, disruptif, incontournable, « à
 
 Le glossaire `terminology/glossary.md` est la référence pour les équivalents NL et DE.
 
-**Anglicismes.** On utilise le mot français s'il existe et s'il est compris (« invite » plutôt que « prompt » est une **[À DÉCIDER]** : « prompt » est l'usage courant, on peut le garder en le définissant une fois). On garde l'anglais quand c'est le nom d'un produit ou l'usage dominant.
+**Anglicismes.** On utilise le mot français s'il existe et s'il est compris. On garde l'anglais quand c'est le nom d'un produit ou l'usage dominant. Décision : on écrit **« prompt »** (usage courant), défini une fois au chapitre 1 comme « la consigne écrite que vous donnez à l'outil d'IA ».
 
 **Citations juridiques.** Format court et vérifiable :
 
