@@ -46,6 +46,23 @@ Le guide explique sans condescendance et sans enthousiasme forcé. Il ne vend pa
 
 révolutionnaire, magique, boost, game changer, disruptif, incontournable, « à l'ère de », « dans un monde où », « libérez votre potentiel ».
 
+### Tics d'écriture « IA » à proscrire
+
+Un texte peut ne contenir aucun mot banni et sonner quand même généré. Les motifs suivants sont à retirer à la relecture :
+
+- **Antithèses en miroir** : « Il ne fait plus X. Il fait Y. », « Ce n'est pas X, c'est Y. »
+- **Triades systématiques** : trois adjectifs, trois verbes, trois propositions en cascade, paragraphe après paragraphe.
+- **Phrases-chocs en fin de paragraphe** : « C'est la clé de tout. », « Et ça change tout. »
+- **Faux suspense par deux-points** : « Résultat : », « Pire : », « Le danger ? »
+- **Métaphores d'ouverture génériques** : la voiture, la boussole, le voyage, la révolution industrielle.
+- **Intertitre en gras au début de chaque paragraphe** d'une liste, quand une phrase normale suffit.
+- **Récapitulatif final qui répète le chapitre** point par point.
+- **Questions rhétoriques en série.**
+- **Adverbes d'intensité** : vraiment, véritablement, profondément, réellement.
+- **Exemples génériques** (« une entreprise », « un client ») quand un exemple belge précis est possible (une commune, un organisme, un document réel).
+
+Ce qui rend un texte humain : des phrases de longueurs variées, des détails concrets et locaux, des transitions simples, et des paragraphes qui ne se terminent pas tous sur une formule.
+
 ## 4. La langue
 
 **Français de Belgique.** On écrit pour le lecteur belge : « numéro d'entreprise », « SPF Finances », « ONSS », « indépendant complémentaire ».
