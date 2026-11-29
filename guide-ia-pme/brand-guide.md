@@ -157,9 +157,24 @@ Sobre, comme le reste du guide. Pas de point d'exclamation, pas de promesse chif
 >
 > Atelya est une entreprise belge spécialisée dans les outils d'IA adaptés au droit et aux démarches belges.
 >
+> **Vous avez acheté ce guide ?** Son prix est déduit de votre premier accompagnement Atelya. Mentionnez le code [CODE] lors de votre prise de contact, avant le [date de validité].
+>
 > atelya.be · [e-mail de contact] · [téléphone]
 
-**[À COMPLÉTER]** : liste exacte des offres, coordonnées, éventuelle remise réservée aux acheteurs du guide.
+Les encadrés de fin de chapitre ne mentionnent pas la remise. Elle n'apparaît que sur la page finale, pour ne pas transformer chaque chapitre en publicité.
+
+### Remise acheteurs
+
+| | Proposition |
+|---|---|
+| **Mécanisme** | Le prix du guide est déduit du premier accompagnement : l'achat du guide devient un acompte. **[À DÉCIDER : ou un pourcentage fixe]** |
+| **Code** | Un code unique par acheteur, généré à la vente, plutôt qu'un code générique qui circule en ligne. Il permet aussi de savoir quels clients viennent du guide. **[À DÉCIDER : faisabilité selon la plateforme de vente]** |
+| **Validité** | Douze mois à partir de l'achat **[À DÉCIDER]** |
+| **Conditions** | Une remise par entreprise, non cumulable, non convertible en argent. Conditions complètes sur atelya.be. |
+
+Pas de formule du type « offre exceptionnelle » ou « places limitées » : la remise est un avantage stable, présenté comme tel.
+
+**[À COMPLÉTER]** : liste exacte des offres, coordonnées, mécanisme et durée de la remise.
 
 ## 7. Mentions obligatoires
 

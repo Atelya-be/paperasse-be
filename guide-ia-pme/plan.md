@@ -143,7 +143,7 @@ Ce qu'on a fait, l'étape suivante (deuxième et troisième tâches), comment re
 
 ## Page finale — Travailler avec Atelya (1 p.)
 
-« Besoin d'aide pour adopter l'IA dans votre PME ? » Ce qu'Atelya propose, coordonnées, éventuelle remise acheteurs. Modèle dans `brand-guide.md`, section 6. Quatrième de couverture : une ligne et atelya.be.
+« Besoin d'aide pour adopter l'IA dans votre PME ? » Ce qu'Atelya propose, coordonnées, remise acheteurs (prix du guide déduit du premier accompagnement). Modèle dans `brand-guide.md`, section 6. Quatrième de couverture : une ligne et atelya.be.
 
 ---
 
