@@ -102,7 +102,7 @@ Avant de confier une tâche à l'IA, prenez trente secondes pour vous poser les 
 
 D'abord, quelles données allez-vous lui confier ? Ce que vous collez dans l'outil part sur les serveurs du fournisseur. Selon l'outil et vos réglages, ces données peuvent être conservées, ou servir à améliorer le service. Les noms de clients, les numéros de registre national, les données médicales et les contrats confidentiels relèvent du RGPD, et parfois du secret professionnel ; le chapitre 5 y revient en détail. D'ici là, une règle simple suffit : ce que vous n'enverriez pas par e-mail à un inconnu n'a rien à faire dans un outil grand public.
 
-Ensuite, qui va relire ? Désignez une personne, et assurez-vous qu'elle est capable de juger le résultat. Un résumé de contrat relu par quelqu'un qui n'a jamais ouvert le contrat n'a pas vraiment été relu.
+Ensuite, qui va relire ? Désignez une personne, et assurez-vous qu'elle est capable de juger le résultat. Un résumé de contrat relu par quelqu'un qui n'a jamais ouvert le contrat n'a pas été relu.
 
 Enfin, que se passe-t-il si la réponse est fausse ? Si la tâche se situe dans la dernière ligne du tableau, l'IA n'est pas le bon outil pour la faire.
 
